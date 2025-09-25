@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script type="module" src="https://cdn.jsdelivr.net/npm/lucide@latest/dist/lucide.esm.js"></script>
+  <style>
+    /* Custom colors */
+    :root {
+      --brand-orange: #ff6600;
+      --brand-purple: #6b21a8;
+      --brand-purple-light: #a78bfa;
+      --gray-input: #f3f4f6;
+      --gray-text: #4b5563;
+      --gray-border: #d1d5db;
+    }
+  </style>
+</head>
+<body class="bg-gray-100">
+
+  <!-- Header -->
+  <header>
+    <!-- Top Bar -->
+    <div class="bg-[var(--brand-purple)] h-[67px] flex items-center justify-between px-6 lg:px-24 text-white text-sm">
+      <div class="flex items-center gap-6">
+        <div class="flex items-center gap-3">
+          <i data-lucide="mail" class="text-[var(--brand-orange)] w-5 h-5"></i>
+          <span>ahmedezz@gmail.com</span>
+        </div>
+        <div class="font-bold">|</div>
+        <div class="flex items-center gap-2">
+          <i data-lucide="phone" class="text-[var(--brand-orange)] w-5 h-5"></i>
+          <span class="font-bold">01015999957</span>
+        </div>
+      </div>
+      <div class="hidden lg:flex items-center gap-3">
+        <span class="font-bold text-sm">INTRO PRICE ! GET ONLINE COURSES @ 25% OFFER</span>
+        <div class="bg-[var(--brand-orange)] rounded-full px-3 py-1">
+          <span class="text-white text-xs font-bold">New</span>
+        </div>
+      </div>
+      <div class="flex items-center gap-4">
+        <div class="flex items-center gap-2">
+          <div class="w-5 h-6 bg-gray-300 rounded-sm"></div>
+          <span class="font-bold">English</span>
+        </div>
+        <div class="font-bold">|</div>
+        <div class="flex items-center gap-2">
+          <svg class="w-5 h-5 fill-[var(--brand-orange)]" viewBox="0 0 20 20">
+            <path d="M10 20C4.47716 20 0 15.5229 0 9.99998C0 4.47718 4.47716 2.47955e-05 10 2.47955e-05C15.5228 2.47955e-05 20 4.47718 20 9.99998C20 15.5229 15.5228 20 10 20ZM10 18C14.4183 18 18 14.4183 18 9.99998C18 5.58175 14.4183 2.00002 10 2.00002C5.58172 2.00002 2 5.58175 2 9.99998C2 14.4183 5.58172 18 10 18ZM6.5 12H12C12.2761 12 12.5 11.7762 12.5 11.5C12.5 11.2239 12.2761 11 12 11H8.00002C6.61929 11 5.5 9.88078 5.5 8.49998C5.5 7.11931 6.61929 6.00003 8.00002 6.00003H9.00002V4.00002H11V6.00003H13.5V7.99997H8.00002C7.72386 7.99997 7.5 8.22388 7.5 8.49998C7.5 8.77618 7.72386 8.99998 8.00002 8.99998H12C13.3807 8.99998 14.5 10.1193 14.5 11.5C14.5 12.8808 13.3807 14 12 14H11V16H9.00002V14H6.5V12Z"/>
+          </svg>
+          <span class="font-bold">Currency</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <div class="bg-white h-[100px] flex items-center justify-between px-6 lg:px-24">
+      <h1 class="text-[42px] font-bold leading-none">
+        <span class="text-[var(--brand-orange)]">Loo</span><span class="text-[var(--brand-purple)]">gooo</span>
+      </h1>
+      <nav class="hidden lg:flex items-center gap-8">
+        <a href="/" class="text-[var(--brand-orange)] font-bold hover:text-[var(--brand-orange)/80]">Home</a>
+        <a href="/courses" class="text-black font-bold hover:text-[var(--brand-orange)]">Courses</a>
+        <a href="/teacher" class="text-black font-bold hover:text-[var(--brand-orange)]">Teacher</a>
+        <a href="/dashboard" class="text-black font-bold hover:text-[var(--brand-orange)]">Dashboard</a>
+        <a href="/blog" class="text-black font-bold hover:text-[var(--brand-orange)]">Blog</a>
+        <a href="/contact" class="text-black font-bold hover:text-[var(--brand-orange)]">Contact Us</a>
+      </nav>
+      <div class="flex items-center gap-4">
+        <div class="relative">
+          <i data-lucide="shopping-cart" class="w-6 h-6 text-black"></i>
+          <div class="absolute -top-2 -right-2 bg-[var(--brand-purple-light)] rounded-full w-4 h-4 flex items-center justify-center text-white text-xs">4</div>
+        </div>
+        <div class="w-px h-8 bg-gray-300 hidden lg:block"></div>
+        <div class="flex items-center gap-2">
+          <i data-lucide="user" class="w-6 h-6 text-black"></i>
+          <span class="font-bold text-sm">Login</span>
+        </div>
+        <button class="bg-[var(--brand-orange)] text-white px-6 py-3 rounded-full font-bold text-base hover:bg-[var(--brand-orange)/90]">Register Now →</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Registration Form -->
+  <div class="w-full max-w-4xl mx-auto bg-white rounded-[21px] p-8 lg:p-12 mt-10">
+    <div class="text-center mb-12">
+      <h2 class="text-[var(--brand-orange)] text-4xl font-bold mb-4">Create Your Account</h2>
+    </div>
+    <form class="space-y-6">
+      <!-- Names -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <input type="text" placeholder="Enter First name" class="w-full px-6 py-4 bg-[var(--gray-input)] rounded-[32px] text-[var(--gray-text)] placeholder:text-[var(--gray-text)] focus:outline-none focus:ring-2 focus:ring-[var(--brand-orange)]"/>
+        <input type="text" placeholder="Enter Middle name" class="w-full px-6 py-4 bg-[var(--gray-input)] rounded-[32px] text-[var(--gray-text)] placeholder:text-[var(--gray-text)] focus:outline-none focus:ring-2 focus:ring-[var(--brand-orange)]"/>
+        <input type="text" placeholder="Enter Last name" class="w-full px-6 py-4 bg-[var(--gray-input)] rounded-[32px] text-[var(--gray-text)] placeholder:text-[var(--gray-text)] focus:outline-none focus:ring-2 focus:ring-[var(--brand-orange)]"/>
+      </div>
+
+      <!-- Username & Email -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 relative">
+        <input type="text" placeholder="Enter user name" class="w-full px-6 py-4 bg-[var(--gray-input)] rounded-[32px] text-[var(--gray-text)] placeholder:text-[var(--gray-text)] focus:outline-none focus:ring-2 focus:ring-[var(--brand-orange)]"/>
+        <div class="relative">
+          <i data-lucide="mail" class="absolute left-4 top-1/2 transform -translate-y-1/2 w-5 h-5 text-[var(--gray-text)]"></i>
+          <input type="email" placeholder="Enter Your E-mail" class="w-full pl-12 pr-6 py-4 bg-[var(--gray-input)] rounded-[32px] text-[var(--gray-text)] placeholder:text-[var(--gray-text)] focus:outline-none focus:ring-2 focus:ring-[var(--brand-orange)]"/>
+        </div>
+      </div>
+
+      <!-- National ID & DOB -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <input type="text" placeholder="National id" class="w-full px-6 py-4 bg-[var(--gray-input)] rounded-[32px] text-[var(--gray-text)] placeholder:text-[var(--gray-text)] focus:outline-none focus:ring-2 focus:ring-[var(--brand-orange)]"/>
+        <div class="relative">
+          <input type="date" class="w-full px-6 py-4 bg-[var(--gray-input)] rounded-[32px] text-[var(--gray-text)] placeholder:text-[var(--gray-text)] focus:outline-none focus:ring-2 focus:ring-[var(--brand-orange)]"/>
+          <i data-lucide="calendar" class="absolute right-4 top-1/2 transform -translate-y-1/2 w-6 h-6 text-[var(--gray-text)] pointer-events-none"></i>
+        </div>
+      </div>
+
+      <!-- Gender & Phone -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="relative">
+          <select class="w-full px-6 py-4 bg-[var(--gray-input)] rounded-[32px] text-[var(--gray-text)] focus:outline-none focus:ring-2 focus:ring-[var(--brand-orange)] appearance-none">
+            <option value="">Choose gender</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+          </select>
+          <i data-lucide="chevron-down" class="absolute right-4 top-1/2 transform -translate-y-1/2 w-6 h-6 text-[var(--gray-text)] pointer-events-none"></i>
+        </div>
+        <input type="tel" placeholder="Enter your phone" class="w-full px-6 py-4 bg-[var(--gray-input)] rounded-[32px] text-[var(--gray-text)] placeholder:text-[var(--gray-text)] focus:outline-none focus:ring-2 focus:ring-[var(--brand-orange)]"/>
+      </div>
+
+      <!-- File Upload -->
+      <div class="flex items-center gap-4">
+        <div class="bg-gray-300 rounded-full px-6 py-3">
+          <span class="text-gray-600 text-sm">Choose file</span>
+        </div>
+        <span class="text-gray-500">No file chosen</span>
+      </div>
+
+      <!-- Password Fields -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 relative">
+        <div class="relative">
+          <i data-lucide="lock" class="absolute left-4 top-1/2 transform -translate-y-1/2 w-5 h-5 text-[var(--gray-text)]"></i>
+          <input type="password" placeholder="Enter password" class="w-full pl-12 pr-12 py-4 bg-[var(--gray-input)] rounded-[32px] text-[var(--gray-text)] placeholder:text-[var(--gray-text)] focus:outline-none focus:ring-2 focus:ring-[var(--brand-orange)]"/>
+          <button type="button" class="absolute right-4 top-1/2 transform -translate-y-1/2">
+            <i data-lucide="eye-off" class="w-5 h-5 text-[var(--gray-text)]"></i>
+          </button>
+        </div>
+        <div class="relative">
+          <i data-lucide="lock" class="absolute left-4 top-1/2 transform -translate-y-1/2 w-5 h-5 text-[var(--gray-text)]"></i>
+          <input type="password" placeholder="Confirm password" class="w-full pl-12 pr-12 py-4 bg-[var(--gray-input)] rounded-[32px] text-[var(--gray-text)] placeholder:text-[var(--gray-text)] focus:outline-none focus:ring-2 focus:ring-[var(--brand-orange)]"/>
+          <button type="button" class="absolute right-4 top-1/2 transform -translate-y-1/2">
+            <i data-lucide="eye-off" class="w-5 h-5 text-[var(--gray-text)]"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Account Type -->
+      <div>
+        <h3 class="text-gray-600 text-xl font-bold mb-4">Account Type</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <button type="button" class="flex items-center justify-center gap-4 px-6 py-4 rounded-[32px] bg-[var(--brand-purple)] text-white">
+            <div class="w-6 h-6 bg-gray-400 rounded"></div>
+            <span class="font-bold text-xl">Teachers</span>
+          </button>
+          <button type="button" class="flex items-center justify-center gap-4 px-6 py-4 rounded-[32px] bg-gray-200 text-gray-500 hover:bg-gray-300">
+            <div class="w-6 h-6 bg-gray-400 rounded"></div>
+            <span class="font-bold text-xl">Students</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Submit Button -->
+      <button type="submit" class="w-full bg-[var(--brand-purple)] text-white py-4 rounded-[32px] font-bold text-2xl hover:bg-[var(--brand-purple)/90] mt-8">Create Account</button>
+
+      <!-- Divider -->
+      <div class="flex items-center gap-4 py-6">
+        <div class="flex-1 h-0.5 bg-[var(--gray-border)]"></div>
+        <span class="text-[var(--gray-text)] font-bold text-xl px-4">Or</span>
+        <div class="flex-1 h-0.5 bg-[var(--gray-border)]"></div>
+      </div>
+
+      <!-- Social Buttons -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <button class="flex items-center justify-center gap-3 px-6 py-4 border border-gray-400 rounded-[32px] hover:bg-gray-50">
+          <div class="w-6 h-6 bg-blue-600 rounded"></div>
+          <span class="text-black text-xl">Register With Facebook</span>
+        </button>
+        <button class="flex items-center justify-center gap-3 px-6 py-4 border border-gray-400 rounded-[32px] hover:bg-gray-50">
+          <div class="w-6 h-6 bg-red-500 rounded"></div>
+          <span class="text-black text-xl">Register With Google</span>
+        </button>
+      </div>
+
+      <!-- Login Link -->
+      <p class="text-center text-gray-500 pt-6">
+        Don't have an account? <a href="/login" class="text-[var(--brand-purple)] font-bold hover:underline">Login Now</a>
+      </p>
+    </form>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-[var(--brand-purple)] text-white mt-12">
+    <div class="px-6 lg:px-24 py-14 grid grid-cols-1 lg:grid-cols-4 gap-12">
+      <div class="lg:col-span-1 space-y-8">
+        <h2 class="text-[42px] font-bold leading-none"><span class="text-[var(--brand-orange)]">Loo</span><span class="text-white">gooo</span></h2>
+        <p class="text-white text-sm leading-relaxed">
+          Integer venenatis consequat elit. Curabitur eget laoreet nibh. Cras euismod, 
+          tellus vitae luctus ultricies, lacus erat sagittis nulla, id ornare velit 
+          ligula congue etiam rhoncus urna.
+        </p>
+        <div class="flex flex-col lg:flex-row gap-4">
+          <input type="email" placeholder="Your mail id here" class="flex-1 w-full px-6 py-3 rounded-full border border-white bg-transparent text-white placeholder:text-white/70 focus:outline-none focus:ring-2 focus:ring-[var(--brand-orange)]"/>
+          <button class="bg-[var(--brand-orange)] text-white px-8 py-3 rounded-full font-medium hover:bg-[var(--brand-orange)/90]">Send Message →</button>
+        </div>
+      </div>
+      <div class="space-y-6">
+        <h3 class="text-[var(--brand-orange)] text-xl font-bold">Contact Us</h3>
+        <div class="space-y-4 text-sm">
+          <p>856 Quired Street Vectoria Road, New York</p>
+          <p>+180 358 2854<br>+758 6987 478</p>
+          <p>contact@example.com</p>
+        </div>
+      </div>
+      <div class="space-y-6">
+        <h3 class="text-[var(--brand-orange)] text-xl font-bold">Explore Courses</h3>
+        <div class="space-y-3 text-sm">
+          <a href="#" class="block hover:text-[var(--brand-orange)]">Microsoft develop</a>
+          <a href="#" class="block hover:text-[var(--brand-orange)]">Modern art</a>
+          <a href="#" class="block hover:text-[var(--brand-orange)]">Management</a>
+          <a href="#" class="block hover:text-[var(--brand-orange)]">Businesses</a>
+          <a href="#" class="block hover:text-[var(--brand-orange)]">Art Science</a>
+          <a href="#" class="block hover:text-[var(--brand-orange)]">Games</a>
+        </div>
+      </div>
+      <div class="space-y-6">
+        <h3 class="text-[var(--brand-orange)] text-xl font-bold">Use Full Links</h3>
+        <div class="space-y-3 text-sm">
+          <a href="#" class="block hover:text-[var(--brand-orange)]">About Us</a>
+          <a href="#" class="block hover:text-[var(--brand-orange)]">Upcoming Events</a>
+          <a href="#" class="block hover:text-[var(--brand-orange)]">Faq Questions</a>
+          <a href="#" class="block hover:text-[var(--brand-orange)]">Privacy Policy</a>
+          <a href="#" class="block hover:text-[var(--brand-orange)]">Gallery</a>
+          <a href="#" class="block hover:text-[var(--brand-orange)]">Contact Us</a>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-white/20 px-6 lg:px-24 py-6 flex flex-col lg:flex-row justify-between items-center gap-4">
+      <p class="text-white text-sm">Copyright @ 2023. All Rights Reserved | WeDesignTech</p>
+      <div class="flex items-center gap-2 text-sm">
+        <span class="text-white font-bold">FB</span><span class="text-white/60">|</span>
+        <span class="text-white font-bold">TW</span><span class="text-white/60">|</span>
+        <span class="text-white font-bold">YU</span><span class="text-white/60">|</span>
+        <span class="text-white font-bold">IN</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
+
